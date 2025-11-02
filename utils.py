@@ -2,7 +2,6 @@
 A module containing utility funtions for training neural networks with PyTorch.
 """
 
-
 import os
 import random
 
